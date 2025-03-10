@@ -1,8 +1,13 @@
 Welcome to the ex250310_first wiki!
 
 
+1.연습제목1
+-메롱1
+-메롱2
 
-
+2.연습제목2
+-태그1
+-태그2
 
 ```C
 #include <stdio.h>
