@@ -10,8 +10,8 @@ Welcome to the ex250310_first wiki!
 - 메롱2
 
 ## 2. 연습 제목2
--태그1
--태그2
+- 태그1
+- 태그2
 
 ```C
 #include <stdio.h>
